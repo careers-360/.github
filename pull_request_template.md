@@ -1,29 +1,17 @@
-## Change Summary
-Describe what has changed and why.
+### Summary
+<!-- What changed and why? -->
 
-## Task / Ticket Reference
+### Related Issue / Ticket
+<!-- Link the relevant task or issue. -->
 
-## Type of Change
-- [ ] Bug fix
-- [ ] New feature
-- [ ] Enhancement
-- [ ] Hotfix
-- [ ] Security fix
-- [ ] Configuration change
+### Testing & Validation
+<!-- Describe testing performed and attach evidence where applicable. -->
 
-## Impact Assessment
-- Affected services:
-- Database changes:
-- Configuration changes:
+### Deployment & Rollback
+<!-- Mention service impact, migrations, configuration changes and rollback steps. Use N/A where applicable. -->
 
-## Testing
-- [ ] Local testing completed
-- [ ] Beta / Staging testing completed
-
-## Deployment and Rollback
-Mention additional steps, if applicable.
-
-## Developer Checklist
-- [ ] No hardcoded credentials or secrets
-- [ ] Unnecessary debug logs removed
-- [ ] Changes reviewed before raising PR
+### Checklist
+- [ ] Self-review completed
+- [ ] Changes tested and validated
+- [ ] No secrets or sensitive data introduced
+- [ ] Deployment impact and rollback reviewed
